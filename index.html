@@ -1,142 +1,376 @@
-<!Doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parthiban | Business Analyst Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:#111827;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(15,23,42,.85),
+    rgba(15,23,42,.85)),
+    url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    margin:20px auto;
+    max-width:800px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#38bdf8;
+    color:#000;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+    border:4px solid #38bdf8;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.project img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+
+.stat{
+    background:#38bdf8;
+    color:#000;
+    text-align:center;
+    padding:25px;
+    border-radius:15px;
+    font-weight:bold;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    background:#020617;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+}
+</style>
 </head>
+
 <body>
-<div id="header">
-    <div class="container">
-        <nav>
-            <img src="./assets/images/Name.png" class="logo">
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Portfolio</a></li>
-            <li><a href="#">Contact</a></li>
-        </nav>
-        <div class="wrapper">
-            <div class="static-txt">I'm a</div>
-            <ul class="dynamic-txts">
-            <li><span>Parthiban</span></li>
-            <li><span>Parthiban</span></li> 
-            <li><span>Parthiban</span></li>
-            <li><span>Parthiban</span></li> 
-            </ul>
+
+<nav>
+    <div class="logo">Parthiban</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Hi, I'm <span>Parthiban</span></h1>
+        <p>
+            Business Analyst • Qlik Sense Developer • Power BI Developer • Data Analytics Professional
+        </p>
+
+        <a href="#about" class="btn">
+            Learn More
+        </a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+
+        <img src="./assets/images/photo-output.jpeg" alt="Parthiban">
+
+        <div class="card">
+
+            <h3>Business Analyst & BI Consultant</h3>
+
+            <br>
+
+            <p>
+            Experienced Business Intelligence Developer and Business Analyst with expertise in Qlik Sense, QlikView, Power BI, SQL and Data Visualization.
+            </p>
+
+            <br>
+
+            <p>
+            Currently working as Consultant at Gain-Insights Solutions, delivering dashboard solutions and enterprise analytics for large-scale telecom environments.
+            </p>
+
+            <br>
+
+            <p>
+            Experienced in requirement gathering, stakeholder management, dashboard development, ETL design, process analysis and business intelligence reporting.
+            </p>
+
         </div>
     </div>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h2>5+</h2>
+            <p>Years Experience</p>
+        </div>
+
+        <div class="stat">
+            <h2>20+</h2>
+            <p>Dashboards Delivered</p>
+        </div>
+
+        <div class="stat">
+            <h2>50+</h2>
+            <p>Reports Automated</p>
+        </div>
+
+        <div class="stat">
+            <h2>100+</h2>
+            <p>Business Users Supported</p>
+        </div>
+
     </div>
-<!---------------about---------->
-<div id="about">
-    <div class="container">
-        <div class="row">
-            <div class="about-col-1">
-                <img src="./assets/images/photo-output.jpeg">
-            </div>
-            <div class="about-col-2">
-                <h1 class="sub-title">About me</h1>
-                <p>Qliksense | Qlik NPrinting | Qlikview | Power BI | SQL Developer</p>
-                <br>
-                <p>I am a Qlik Sense Business Intelligence Developer with extensive 
-                    experience in developing and maintaining Qlik Sense applications. 
-                    Currently, I am working at Gain-Insights solutions, where I have been responsible for developing 
-                    new apps and maintaining existing ones within the Tata communication ecosystem.
-                    My role involves transposing complex business requirements into 
-                    Qlik Sense dashboards, managing the ETL processes, and customizing 
-                    data to meet specific business needs.</p>
-                <br>
-                <p>Before Gain-Insights, I worked at Wisvalour Technology solutions as a Qlik Sense Business 
-                    Intelligence Developer, where I gathered and translated complex business 
-                    requirements into optimal and scalable data models and visualizations and managed data creation, 
-                    updates, and reloading tasks. In my previous roles, I served as a Technical 
-                    Qlik Sense Business Analyst at PTC for over two years, where I designed apps, 
-                    created visualizations, and tested and validated data and apps in collaboration 
-                    with various departments.</p>
-<br>
-<br>
-                    <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')"> Skills</p>
-                        <p class="tab-links" onclick="opentab('experience')"> Experience</p>
-                        <p class="tab-links" onclick="opentab('education')">Education</p>
-                    </div>
-                    <div class="tab-contents active-tab" id="skills">
-                            <div class="float1">
-                                    <ul><li> <span><b> Skills</b></span></li>
-                                    <li> Critical Thinking</li>
-                                    <li> Analytic Reasoning</li>
-                                    <li> Decision Making</li>
-                                    <li> Problem Solving Skills</li>
-                                    <li> Communication</li></ul>
-                            </div>
-                            
-                            <div class="float2">
-                                   <ul> <li><span><b> Known Tools</b></span></li> 
-                                    <li> QlikSense</li>
-                                    <li> NPrinting</li>
-                                    <li> Qlik Saas</li>
-                                    <li> Qlikview</li>
-                                    <li> Power BI</li>
-                                    <li> Tableau</li>
-                                    <li> SQL</li>  </ul>  
-                            </div>
-                            
-                    </div>
-                    <div class="tab-contents" id="experience">
-                                    <ul><li> <span><b> Oct 2023 - Present (Present 1 yrs)</b></span></li>
-                                    <li> Consultant at Gain-Insights</li><br>
-                                    <ul><li> <span><b> Aug 2021 - Sep 2023 (2 Yrs 2 mos)</b></span></li>
-                                        <li> Technical Consultant at Wisvalour Technology Solutions</li>
-                            
-                    </div>
-                    <div class="tab-contents" id="education">
-                                    <ul><li> <span><b> 2017 - 2021 </b></span></li>
-                                    <li> BE-CSE from Kamaraj College of Engineering and Technology with 70%.</li>
-                                    <ul><li> <span><b> 2017</b></span></li>
-                                    <li> 12th from N.S Boys School with 70%.</li>
-                                    <ul><li> <span><b> 2015</b></span></li>
-                                        <li> 10th from N.S Boys School with 94.5%.</li>
-                    </div>
-                    
+
+</section>
+
+<section id="skills">
+
+    <h2 class="section-title">Core Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill-card">
+            <h3>Business Analysis</h3>
+            <p>Requirement Gathering, GAP Analysis, BRD, Functional Specifications</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>BI & Analytics</h3>
+            <p>Qlik Sense, QlikView, Power BI, Tableau</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Data Management</h3>
+            <p>SQL, Data Modelling, ETL Processes, KPI Reporting</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Stakeholder Management</h3>
+            <p>Workshops, Requirement Sessions, User Support</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <img src="./assets/images/IMG_0842.jpeg">
+
+            <div class="project-content">
+                <h3>Professional Award</h3>
+                <p>
+                    Recognition for successful delivery of Business Intelligence and Analytics solutions.
+                </p>
             </div>
         </div>
-    </div>
-</div>
-<!---------------Portfolio---------->
-<div id="portfolio">
-    <div class="container">
-        <h1 class="sub-title">Achievements</h1>
-        <div class="work-list">
-            <div class="work">
-                <img src="./assets/images/IMG_0842.jpeg" >
+
+        <div class="project">
+            <img src="./assets/images/Cert.jpeg">
+
+            <div class="project-content">
+                <h3>Professional Certification</h3>
+                <p>
+                    Earned certifications demonstrating expertise in analytics and reporting technologies.
+                </p>
             </div>
-            <div class="work">
-                    <img src="./assets/images/Cert.jpeg" >
-            </div>
-                
         </div>
+
     </div>
-</div>
 
-<script>
+</section>
 
-    var tablinks=document.getElementsByClassName("tab-links");
-    var tabcontents=document.getElementsByClassName("tab-contents");
+<section id="contact">
 
-    function opentab(tabname){
-        for (tablink of tablinks){
-            tablink.classList.remove("active-link");
-        }
-        for (tabcontent of tabcontents){
-            tabcontent.classList.remove("active-tab");
-        }
-        event.currentTarget.classList.add("active-link");
-        document.getElementById(tabname).classList.add("active-tab");
-    }
-</script>
+    <h2 class="section-title">Contact</h2>
 
+    <div class="card contact">
+
+        <h3>Let's Connect</h3>
+
+        <br>
+
+        <p>Email: your-email@example.com</p>
+        <p>LinkedIn: linkedin.com/in/parthiban</p>
+        <p>GitHub: github.com/Parthiban-analyst</p>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Parthiban | Business Analyst Portfolio
+</footer>
 
 </body>
 </html>
