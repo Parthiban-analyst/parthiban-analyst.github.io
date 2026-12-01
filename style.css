@@ -1,230 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parthiban Portfolio</title>
+
+<style>
+
+/* Paste ALL your CSS here */
+
 *{
-margin: 0;
-padding: 0;
-font-family: 'Poppins',sans-serif;
-box-sizing: border-box;
+margin:0;
+padding:0;
+font-family:'Poppins',sans-serif;
+box-sizing:border-box;
 }
+
 body{
-    background: #000000;
-    color: #fff;
+background:#000;
+color:#fff;
 }
+
 #header{
-    width: 100%;
-    height: 100vh;
-    background-image: url(./assets/images/bg.png);
-    background-size: auto;
-    background-repeat: no-repeat;
-    background-position: right;
+width:100%;
+height:100vh;
+background-image:url('./assets/images/bg.png');
+background-size:auto;
+background-repeat:no-repeat;
+background-position:right;
 }
-/*----------------------------------------------*/
+
 .wrapper{
-    display: flex;
-    margin-top: 20%;
-    font-size: 30px;
-  }
-  .wrapper .static-txt{
-    color: #fff;
-    font-size: 60px;
-    font-weight: 400;
-  }
-  .wrapper .dynamic-txts{
-    margin-left: 15px;
-    height: 90px;
-    line-height: 90px;
-    overflow: hidden;
-  }
-  .dynamic-txts li{
-    list-style: none;
-    color: #FC6D6D;
-    font-size: 60px;
-    font-weight: 500;
-    position: relative;
-    top: 0;
-    animation: slide 12s steps(4) infinite;
-  }
-  @keyframes slide {
-    100%{
-      top: -360px;
-    }
-  }
-  .dynamic-txts li span{
-    position: relative;
-    margin: 5px 0;
-    line-height: 80px;
-  }
-  .dynamic-txts li span::after{
-    content: "";
-    position: absolute;
-    left: 0;
-    height: 100%;
-    width: 100%;
-    background: #000000;
-    border-left: 4px solid #000000;
-    animation: typing 3s steps(10) infinite;
-  }
-  @keyframes typing {
-    40%, 60%{
-      left: calc(100% + 30px);
-    }
-    100%{
-      left: 0;
-    }
-  }
-  
+display:flex;
+margin-top:20%;
+font-size:30px;
+}
 
+.wrapper .static-txt{
+color:#fff;
+font-size:60px;
+font-weight:400;
+}
 
-/*----------------------------------------------*/
+.wrapper .dynamic-txts{
+margin-left:15px;
+height:90px;
+line-height:90px;
+overflow:hidden;
+}
 
+.dynamic-txts li{
+list-style:none;
+color:#FC6D6D;
+font-size:60px;
+font-weight:500;
+position:relative;
+top:0;
+animation:slide 12s steps(4) infinite;
+}
+
+@keyframes slide{
+100%{
+top:-360px;
+}
+}
+
+.dynamic-txts li span{
+position:relative;
+margin:5px 0;
+line-height:80px;
+}
+
+.dynamic-txts li span::after{
+content:"";
+position:absolute;
+left:0;
+height:100%;
+width:100%;
+background:#000;
+border-left:4px solid #000;
+animation:typing 3s steps(10) infinite;
+}
+
+@keyframes typing{
+40%,60%{
+left:calc(100% + 30px);
+}
+100%{
+left:0;
+}
+}
 
 .container{
-    padding: 10px 10%;
+padding:10px 10%;
 }
+
 nav{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
 }
+
 .logo{
-    width: 140px;
+width:140px;
 }
+
 nav ul li{
-    display: inline-block;
-    list-style: none;
-    margin: 10px 20px;
+display:inline-block;
+list-style:none;
+margin:10px 20px;
 }
+
 nav ul li a{
-    color: #fff;
-    text-decoration: none;
-    font-size: 18px;
-    position: relative;
+color:#fff;
+text-decoration:none;
+font-size:18px;
+position:relative;
 }
+
 nav ul li a::after{
-    content: '';
-    width: 0;
-    height: 3px;
-    background: #ff004f;
-    position: absolute;
-    left: 0;
-    bottom: -6px;
-    transition: 0.5s;
+content:'';
+width:0;
+height:3px;
+background:#ff004f;
+position:absolute;
+left:0;
+bottom:-6px;
+transition:.5s;
 }
+
 nav ul li a:hover::after{
-    width: 100%;
-}
-.header-text{
-    margin-top: 20%;
-    font-size: 30px;
-}
-.header-text h1{
-    margin-top: 20px;
-    font-size: 60px;
-}
-.header-text h1 span{
-    color: #ff004f;
+width:100%;
 }
 
-/*------about-------*/
 #about{
-    padding: 80px 0;
-    color: #ababab;
+padding:80px 0;
+color:#ababab;
 }
+
 .row{
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
 }
+
 .about-col-1{
-    flex-basis: 35%;
+flex-basis:35%;
 }
+
 .about-col-1 img{
-    width: 100%;
-    border-radius: 15px;
+width:100%;
+border-radius:15px;
 }
+
 .about-col-2{
-    flex-basis: 60%;
+flex-basis:60%;
 }
+
 .sub-title{
-    font-size: 60px;
-    font-weight: 600;
-    color: #fff;
+font-size:60px;
+font-weight:600;
+color:#fff;
 }
+
 .tab-titles{
-    display: flex;
-    margin: 20px 0 40px;
+display:flex;
+margin:20px 0 40px;
 }
+
 .tab-links{
-    margin-right: 50px;
-    font-size: 18px;
-    font-weight: 500;
-    cursor: pointer;
-    position: relative;
+margin-right:50px;
+font-size:18px;
+font-weight:500;
+cursor:pointer;
+position:relative;
 }
+
 .tab-links::after{
-    content: "";
-    width: 0;
-    height: 3px;
-    background: #ff004f;
-    position: absolute;
-    left: 0;
-    bottom: -8px;
-    transition: 0.5s;
+content:"";
+width:0;
+height:3px;
+background:#ff004f;
+position:absolute;
+left:0;
+bottom:-8px;
+transition:.5s;
 }
+
 .tab-links.active-link::after{
-    width: 50%;
-}
-.tab-contents {
-    display: flex;
+width:50%;
 }
 
-.float1 {
-    flex: 0.5;
-}  
-
-.float1 ul li{
-    list-style: none;
-    margin: 10px 0;
+.float1{
+flex:.5;
 }
+
+.float1 ul li,
 .float2 ul li{
-    list-style: none;
-    margin: 10px 0;
-}
-.tab-contents ul li span{
-    color: #b54769;
-    font-size: 16px;
-}
-.tab-contents ul li{
-    list-style: none;
-    margin: 10px 0;
-}   
-.tab-contents{
-    display: none;
-}
-.tab-contents.active-tab{
-    display: block flex;
-    
+list-style:none;
+margin:10px 0;
 }
 
-/*------portfolio-------*/
+.tab-contents ul li span{
+color:#b54769;
+font-size:16px;
+}
+
+.tab-contents{
+display:none;
+}
+
+.tab-contents.active-tab{
+display:flex;
+}
+
 #portfolio{
-    padding: 50px 0;
+padding:50px 0;
 }
+
 .work-list{
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-    grid-gap: 40px;
-    margin-top: 50px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+grid-gap:40px;
+margin-top:50px;
 }
+
 .work{
-    border-radius: 10px;
-    position: relative;
-    overflow: hidden;
+border-radius:10px;
+overflow:hidden;
 }
+
 .work img{
-    width: 100%;
-    height: 70%;
-    border-radius: 10px;
-    display: block;
+width:100%;
+border-radius:10px;
+display:block;
 }
+
+@media(max-width:768px){
+
+.wrapper{
+flex-direction:column;
+}
+
+.wrapper .static-txt,
+.dynamic-txts li{
+font-size:35px;
+}
+
+.about-col-1,
+.about-col-2{
+flex-basis:100%;
+}
+
+.sub-title{
+font-size:40px;
+}
+
+nav ul{
+margin-top:20px;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Your existing HTML content here -->
+
+</body>
+</html>
 
 
